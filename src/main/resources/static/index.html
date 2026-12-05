@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#162d2b"><meta name="description" content="Compare your resume with a job description and inspect the evidence behind each skill match.">
+  <title>FolioLens • Resume workspace</title>
+  <link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="nav wrap">
+    <a href="./" class="brand" aria-label="FolioLens home"><i class="brandmark" aria-hidden="true"></i>Folio<span>Lens</span></a>
+    <nav><a class="current" href="#workspace">Workspace</a><button type="button" id="method">How it works <span aria-hidden="true">↗</span></button></nav>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><p class="kicker light"><i></i>Resume analyzer</p><h1 id="hero-title">See where your<br>resume <em>fits.</em></h1>
+      <p>Compare your experience with a job description.<br class="wide"> See the skills you share and the gaps worth a closer look.</p></div>
+      <div class="drawing" aria-hidden="true"><div class="orbit"></div><div class="sheet back"><i></i><i></i><i></i><i></i></div><div class="sheet front"><b></b><span></span><hr><i></i><i></i><i></i><i></i></div><div class="lens"><span></span></div></div>
+    </section>
+    <section id="workspace" aria-labelledby="workspace-title">
+      <div class="section-head"><div><p class="kicker">Analysis workspace</p><h2 id="workspace-title">Compare documents</h2></div><button class="ghost" id="sample" type="button"><span aria-hidden="true">✧</span> Load sample</button></div>
+      <form id="analyzer">
+        <div class="editors">
+          <section class="editor"><div class="editor-head"><span class="tile mint" aria-hidden="true"><i class="docicon"></i></span><h3><label for="resume">Your resume</label></h3></div>
+            <textarea id="resume" maxlength="40000" required aria-describedby="resume-count" placeholder="Paste your resume text, including your skills and project experience…"></textarea>
+            <div class="editor-foot"><button id="import" class="text-btn" type="button"><span aria-hidden="true">↑</span> Import PDF or TXT</button><input id="file" type="file" accept=".pdf,.txt" hidden><span id="resume-count">0 / 40,000</span></div>
+          </section>
+          <section class="editor"><div class="editor-head"><span class="tile sand" aria-hidden="true"><i class="brieficon"></i></span><h3><label for="job">Job description</label></h3></div>
+            <textarea id="job" maxlength="40000" required aria-describedby="job-count" placeholder="Paste the role description, responsibilities and skills from the job listing…"></textarea>
+            <div class="editor-foot"><span>Plain text</span><span id="job-count">0 / 40,000</span></div>
+          </section>
+        </div>
+        <div class="actions"><span class="privacy"><i></i> Documents stay in this app session.</span><button class="primary" id="analyze" type="submit">Analyze match <span aria-hidden="true">→</span></button></div>
+        <p class="status" id="status" role="status"></p>
+      </form>
+    </section>
+    <section id="report" aria-labelledby="report-title" hidden>
+      <div class="section-head"><div><p class="kicker">Analysis report</p><h2 id="report-title" tabindex="-1">Your match breakdown</h2></div><button class="ghost" id="download" type="button">Download report <span aria-hidden="true">↓</span></button></div>
+      <div class="metrics"><div class="scorebox"><div class="ring" id="ring"><strong id="score"></strong></div><div><h3>Skill coverage</h3><p id="score-detail"></p></div></div><div class="modelbox"><p class="kicker">Role prediction</p><h3 id="role"></h3><p>Estimated from the job description by the local role classifier.</p></div></div>
+      <div class="results-grid"><div class="result-card"><h3>Matched skills <small id="matched-num"></small></h3><p>Select a skill to read its first mention in your resume.</p><div id="matches" class="chips"></div><blockquote id="excerpt" hidden></blockquote></div>
+      <div class="result-card"><h3>Skills to review <small id="gap-num"></small></h3><p>These appear in the role description. Add an example if you have that experience.</p><div id="gaps" class="chips"></div></div></div>
+      <details class="extra"><summary>Other skills found in your resume</summary><div class="chips" id="extra"></div></details>
+    </section>
+  </main>
+  <footer class="wrap"><span>FolioLens</span><span>Resume analysis workspace</span></footer>
+  <dialog id="guide"><div class="dialog-head"><p class="kicker">Method</p><button id="close" aria-label="Close explanation">×</button></div><h2>Inside the analysis</h2>
+    <h3>Skill coverage</h3><p>FolioLens identifies skills in the job description using a curated dictionary and aliases. Coverage is the number also mentioned in your resume divided by the number identified in the description. Each skill counts once.</p>
+    <h3>Role prediction</h3><p>A multinomial Naive Bayes model uses word patterns from 40 labeled examples to estimate one of five technical role families. Weak or unfamiliar text can return “Unclassified.”</p>
+    <h3>Reading your report</h3><p>The report measures text overlap. It treats preferred and required skills equally and can count negated mentions. Check the excerpts before updating your resume. Coverage does not predict an interview or an employer’s ATS score.</p>
+  </dialog>
+</body></html>

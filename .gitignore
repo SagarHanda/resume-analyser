@@ -1,0 +1,12 @@
+target/
+dist/
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.env
+.DS_Store
+Thumbs.db
+*.log

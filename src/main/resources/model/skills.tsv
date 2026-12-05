@@ -1,0 +1,78 @@
+Java	java
+JavaScript	javascript|ecmascript|js
+TypeScript	typescript|ts
+Python	python
+SQL	sql|structured query language
+C++	c++
+C#	c#|c sharp
+.NET	.net|asp.net|dotnet
+Go	golang|go programming|go language
+Kotlin	kotlin
+Rust	rust
+HTML	html|html5
+CSS	css|css3
+Sass	sass|scss
+React	react|reactjs|react.js
+Next.js	next.js|nextjs
+Vue	vue|vue.js|vuejs
+Angular	angular
+Node.js	node.js|nodejs
+Express	express.js|expressjs|express
+Spring Boot	spring boot|springboot
+Spring MVC	spring mvc
+Hibernate	hibernate
+JPA	jpa|jakarta persistence|java persistence api
+REST APIs	rest|restful|rest api|rest apis|restful api|restful apis
+GraphQL	graphql
+MySQL	mysql
+PostgreSQL	postgresql|postgres
+MongoDB	mongodb|mongo
+Redis	redis
+Kafka	kafka|apache kafka
+RabbitMQ	rabbitmq
+Microservices	microservices|microservice
+JUnit	junit|junit5|junit 5
+Mockito	mockito
+Jest	jest
+Playwright	playwright
+Git	git
+GitHub Actions	github actions
+CI/CD	ci/cd|ci cd|continuous integration|continuous delivery
+Docker	docker
+Kubernetes	kubernetes|k8s
+AWS	aws|amazon web services
+Azure	azure
+GCP	gcp|google cloud|google cloud platform
+Terraform	terraform
+Linux	linux
+Bash	bash|shell scripting
+Maven	maven
+Gradle	gradle
+Pandas	pandas
+NumPy	numpy
+scikit-learn	scikit-learn|sklearn|scikit learn
+Machine learning	machine learning
+ETL	etl|extract transform load
+Spark	pyspark|apache spark
+Excel	excel|microsoft excel
+Power BI	power bi|powerbi
+Tableau	tableau
+Data visualization	data visualization|data visualisation
+Figma	figma
+Accessibility	accessibility|wcag|a11y
+Responsive design	responsive design|responsive layouts|responsive web design
+Unit testing	unit tests|unit testing|unit test
+Integration testing	integration tests|integration testing|integration test
+Agile	agile|scrum
+Data structures	data structures
+Algorithms	algorithms
+Object-oriented programming	oop|object oriented programming|object-oriented programming
+Jenkins	jenkins
+Ansible	ansible
+Prometheus	prometheus
+Grafana	grafana
+FastAPI	fastapi
+Django	django
+Flask	flask
+Selenium	selenium
+Cypress	cypress
